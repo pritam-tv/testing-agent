@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Environment & secrets
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.*
+*secret*
+*credentials*
+*api_key*
+
+# Build output
+dist/
+build/
+*.js.map
+
+# Test results & reports
+test-results/
+playwright-report/
+coverage/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker volumes
+postgres_data/
+redis_data/
